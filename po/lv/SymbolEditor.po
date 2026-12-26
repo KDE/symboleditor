@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the symboleditor package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: symboleditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-10 00:42+0000\n"
-"PO-Revision-Date: 2024-12-19 08:59+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +22,7 @@ msgstr ""
 #: src/Commands.cpp:73 src/MainWindow.cpp:913
 #, kde-format
 msgid "Move To"
-msgstr "Pārvietot uz "
+msgstr "Pārvietot uz"
 
 #: src/Commands.cpp:106 src/MainWindow.cpp:922
 #, kde-format
@@ -106,7 +107,7 @@ msgstr "Mainīt savienojuma stilu"
 #: src/Commands.cpp:693 src/MainWindow.cpp:712
 #, kde-format
 msgid "Delete Symbol"
-msgstr "Dzēst simbolu"
+msgstr "Dzēst rakstu"
 
 #: src/Commands.cpp:726 src/MainWindow.cpp:895
 #, kde-format
@@ -131,17 +132,17 @@ msgstr "Pievienot rakstzīmi"
 #: src/Editor.cpp:172
 #, kde-format
 msgid "Select a new starting position."
-msgstr "Izvēlēties jaunu sākuma pozīciju."
+msgstr "Izvēlieties jaunu sākuma pozīciju."
 
 #: src/Editor.cpp:177
 #, kde-format
 msgid "Select the line end point."
-msgstr "Izvēlēties līnijas gala punktu."
+msgstr "Izvēlieties līnijas gala punktu."
 
 #: src/Editor.cpp:182
 #, kde-format
 msgid "Select the first control point."
-msgstr "Izvēlēties pirmo kontroles punktu."
+msgstr "Izvēlieties pirmo kontroles punktu."
 
 #: src/Editor.cpp:183
 #, kde-format
@@ -166,12 +167,12 @@ msgstr "Izvēlieties otro stūri."
 #: src/Editor.cpp:192
 #, kde-format
 msgid "Select the first corner of the bounding rectangle."
-msgstr "Izvēlieties pirmo stūri savienojošajam četrstūrim."
+msgstr "Izvēlieties aptverošā taisnstūra pirmo stūri."
 
 #: src/Editor.cpp:193
 #, kde-format
 msgid "Select the second corner of the bounding rectangle."
-msgstr "Izvēlieties otro stūri savienojošajam četrstūrim."
+msgstr "Izvēlieties aptverošā taisnstūra otro stūri."
 
 #: src/Editor.cpp:197
 #, kde-format
@@ -191,7 +192,7 @@ msgstr "Mēģināja lasīt bojātus datus"
 #: src/Exceptions.cpp:76 src/Exceptions.cpp:106
 #, kde-format
 msgid "Undefined status message %1"
-msgstr "Nedefinēta statusa ziņojums „%1“"
+msgstr "Nedefinēts statusa ziņojums „%1“"
 
 #: src/Exceptions.cpp:101
 #, kde-format
@@ -211,7 +212,7 @@ msgstr "Krustdūrienu rakstu redaktors."
 #: src/Main.cpp:92
 #, kde-format
 msgid "(c)2011-2019 Stephen Allewell"
-msgstr "(c)2011—2019 Stephen Allewell"
+msgstr "(c)2011–2019 Stephen Allewell"
 
 #: src/Main.cpp:98
 #, kde-format
@@ -233,7 +234,7 @@ msgstr "toms.trasuns@posteo.net"
 #: src/MainWindow.cpp:198 src/MainWindow.cpp:428 src/MainWindow.cpp:575
 #, kde-format
 msgid "Untitled"
-msgstr "Nenosaukts"
+msgstr "Bez nosaukuma"
 
 #: src/MainWindow.cpp:207
 #, kde-format
@@ -255,7 +256,7 @@ msgstr "Vai saglabāt raksta izmaiņas?"
 #: src/MainWindow.cpp:316
 #, kde-format
 msgid "Save changes to the library?"
-msgstr "Vai izmaiņas saglabāt bibliotēkā?"
+msgstr "Vai saglabāt bibliotēkas izmaiņas?"
 
 #: src/MainWindow.cpp:347
 #, kde-format
@@ -320,7 +321,7 @@ msgstr ""
 #: src/MainWindow.cpp:459
 #, kde-format
 msgid "Save As..."
-msgstr "Saglabāt kā..."
+msgstr "Saglabāt kā…"
 
 #: src/MainWindow.cpp:529
 #, kde-format
@@ -335,7 +336,7 @@ msgstr "Atsaukt „%1“"
 #: src/MainWindow.cpp:634
 #, kde-format
 msgid "Redo %1"
-msgstr "Atatsaukt „%1“"
+msgstr "Atkārtot „%1“"
 
 #: src/MainWindow.cpp:648
 #, kde-format
@@ -361,7 +362,7 @@ msgid ""
 "Imports another library appending the symbols it contains to the current "
 "library."
 msgstr ""
-"Importēt citu bibliotēku, pievienojot tajā esošos rakstus pašreizējai "
+"Importē citu bibliotēku, pievienojot tajā esošos rakstus pašreizējai "
 "bibliotēkai."
 
 #: src/MainWindow.cpp:779
@@ -405,30 +406,28 @@ msgid ""
 "Enable path filling. The path defines the closed boundary of the shape and "
 "the path is filled with the selected fill method."
 msgstr ""
-"Ieslēgs ceļa aizpildīšanu. Ceļu definē ar slēgtām figūras robežām un "
+"Ieslēdz ceļa aizpildīšanu. Ceļu definē ar slēgtām figūras robežām un "
 "aizpilda, izmantojot izraudzīto aizpildīšanas metodi."
 
 #: src/MainWindow.cpp:811
 #, kde-format
 msgid "Odd Even Fill"
-msgstr "Pretējs aizpildījums"
+msgstr "Pāra-nepāra aizpildījums"
 
 #: src/MainWindow.cpp:812
 #, kde-format
 msgid "The Odd Even fill method will fill alternate areas of the symbol."
-msgstr ""
-"Pretēja aizpildījuma metode aizpildīs raksta neaizpildītās vietas un notīrīs "
-"aizpildītās"
+msgstr "Pāra-nepāra aizpildījuma metode aizpildīs raksta apgabalus pārmaiņus."
 
 #: src/MainWindow.cpp:820
 #, kde-format
 msgid "Winding Fill"
-msgstr "Viļņains aizpildījums"
+msgstr "Aptinuma aizpildījums"
 
 #: src/MainWindow.cpp:821
 #, kde-format
 msgid "The Winding fill method will fill the complete interior of the path."
-msgstr "Viļņaina aizpildījuma metode aizpildīs visu ceļa iekšpusi."
+msgstr "Aptinuma aizpildījuma metode aizpildīs visu ceļa iekšpusi."
 
 #: src/MainWindow.cpp:834
 #, kde-format
@@ -445,7 +444,7 @@ msgid ""
 msgstr ""
 "Plakans gals nozīmē, ka līnijas gals izskatīsies kā taisni nogriezts.\n"
 "\n"
-"Iestatījums ir piemērojams tiki neaizpildītiem ceļiem"
+"Iestatījums ir piemērojams tikai neaizpildītiem ceļiem."
 
 #: src/MainWindow.cpp:843
 #, kde-format
@@ -463,7 +462,7 @@ msgstr ""
 "Kvadrātains gals nozīmē, ka līnijas gals izskatīsies kā kvadrāts un būs "
 "projicēts uz priekšu tik tālu, cik plata ir puse līnijas.\n"
 "\n"
-"Iestatījums ir piemērojams tiki neaizpildītiem ceļiem"
+"Iestatījums ir piemērojams tikai neaizpildītiem ceļiem."
 
 #: src/MainWindow.cpp:852
 #, kde-format
@@ -481,7 +480,7 @@ msgstr ""
 "Noapaļots gals nozīmē, ka līnijas gals izskatīsies noapaļots, bet "
 "noapaļojuma rādiuss būs tik liels, cik plata ir puse līnijas.\n"
 "\n"
-"Iestatījums ir piemērojams tiki neaizpildītiem ceļiem"
+"Iestatījums ir piemērojams tikai neaizpildītiem ceļiem."
 
 #: src/MainWindow.cpp:866
 #, kde-format
@@ -570,7 +569,7 @@ msgid ""
 "Add a straight line from the current position to a defined end point. The "
 "end point becomes the new current position."
 msgstr ""
-"Pievienot taisnu līniju no pašreizējās pozīcijas līdz noteiktam galapunktam. "
+"Pievieno taisnu līniju no pašreizējās pozīcijas līdz noteiktam galapunktam. "
 "Galapunkts kļūst par jauno pašreizējo pozīciju."
 
 #: src/MainWindow.cpp:932
@@ -608,8 +607,8 @@ msgid ""
 "Add an ellipse as a separate sub path defined by a bounding rectangle "
 "represented by two opposite corners."
 msgstr ""
-"Pievienot elipsi kā atsevišķu apakšceļu, ko definēt aptverošs četrstūris ar "
-"tā diviem pretējiem stūriem."
+"Pievieno elipsi kā atsevišķu apakšceļu, ko definē aptverošs taisnstūris ar "
+"diviem pretējiem stūriem."
 
 #: src/MainWindow.cpp:958
 #, kde-format
@@ -624,7 +623,7 @@ msgid ""
 "additional sub paths may be added to the character."
 msgstr ""
 "Atļauj ievietot rakstzīmi no jebkura fonta kā slēgtu apakšceļu. Ievietotā "
-"rakstzīmi pārrakstīs visus jau pastāvošos ceļus, tomēr rakstzīmei iespējams "
+"rakstzīme pārrakstīs visus jau pastāvošos ceļus, tomēr rakstzīmei iespējams "
 "pievienot papildu apakšceļus."
 
 #: src/MainWindow.cpp:970
@@ -674,7 +673,7 @@ msgstr "Ieslēgt pielipšanu"
 #: src/MainWindow.cpp:1005
 #, kde-format
 msgid "Enable snapping of points to guide intersections or to the grid."
-msgstr "Iesniedz punktu „pielipšanu“ pie režģa krustpunktiem"
+msgstr "Ieslēdz punktu „pielipšanu“ pie palīglīniju krustpunktiem vai režģa."
 
 #: src/MainWindow.cpp:1012
 #, kde-format
@@ -684,7 +683,7 @@ msgstr "Ieslēgt palīglīnijas"
 #: src/MainWindow.cpp:1013
 #, kde-format
 msgid "Enable the generation of guide intersections."
-msgstr "Ieslēdz palīglīniju ģenerēšanu"
+msgstr "Ieslēdz palīglīniju krustpunktu ģenerēšanu."
 
 #. i18n: ectx: label, entry (Editor_GridElements), group (editor)
 #: SymbolEditor.kcfg:10
@@ -708,7 +707,7 @@ msgstr "Elementu skaits grupā."
 #: SymbolEditor.kcfg:22
 #, kde-format
 msgid "The size of a point in pixels."
-msgstr "Punkta izmērs pikseļos"
+msgstr "Punkta izmērs pikseļos."
 
 #. i18n: ectx: label, entry (Editor_SnapThreshold), group (editor)
 #: SymbolEditor.kcfg:26
@@ -726,7 +725,7 @@ msgstr "Apmalei izmantoto šūnas elementu skaits."
 #: SymbolEditor.kcfg:34
 #, kde-format
 msgid "The color of the preferred size rectangle"
-msgstr "Vēlamā četrstūra izmēra krāsa"
+msgstr "Vēlamā izmēra taisnstūra krāsa"
 
 #. i18n: ectx: label, entry (Editor_GuideLineColor), group (editor)
 #: SymbolEditor.kcfg:38
@@ -816,10 +815,10 @@ msgstr "Vēlamā izmēra kastītes krāsa"
 #: ui/EditorConfigPage.ui:158
 #, kde-format
 msgid "Guide line color"
-msgstr "Vadlīnijas krāsa"
+msgstr "Palīglīniju krāsa"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_Editor_SimplifiedGuideLines)
 #: ui/EditorConfigPage.ui:176
 #, kde-format
 msgid "Simplified guide lines"
-msgstr "Vienkāršotas vadlīnijas"
+msgstr "Vienkāršotas palīglīnijas"
